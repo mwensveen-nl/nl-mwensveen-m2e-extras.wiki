@@ -1,4 +1,6 @@
-This project contains a number of *Eclipse M2E project connectors*.
+# nl-mwensveen-m2e-extras
+
+This project contains a number of **Eclipse M2E project connectors**.
 
 
 Configurators like these are needed to prevent the 'Plugin execution not covered by lifecycle configuration' errors you can get from the Eclipse M2E plugin.
@@ -8,12 +10,12 @@ For more information on project connectors see http://wiki.eclipse.org/M2E_plugi
 The connectors can be installed in Eclipse (Luna) by adding a new repository to the available update sides (help/Install New Software/Add).
 Create a repository:
   * Name: nl-mwensveen-m2e-extras
-  * Location: http://nl-mwensveen-m2e-extras.googlecode.com/git/p2/2.0.0
+  * Location: http://mwensveen-nl.github.io/nl-mwensveen-m2e-extras/p2/2.0.0/
 
 Other versions:
-  * Eclipse Juno with M2E 1.3 use location: http://nl-mwensveen-m2e-extras.googlecode.com/git/p2/0.8.0
-  * Eclipse Juno with M2E 1.4 use location: http://nl-mwensveen-m2e-extras.googlecode.com/git/p2/0.9.0
-  * Eclipse Kepler with M2E 1.4 use location: http://nl-mwensveen-m2e-extras.googlecode.com/git/p2/1.0.0
+  * Eclipse Juno with M2E 1.3 use location: http://mwensveen-nl.github.io/nl-mwensveen-m2e-extras/p2/0.8.0
+  * Eclipse Juno with M2E 1.4 use location: http://mwensveen-nl.github.io/nl-mwensveen-m2e-extras/p2/0.9.0
+  * Eclipse Kepler with M2E 1.4 use location: http://mwensveen-nl.github.io/nl-mwensveen-m2e-extras/p2/p2/1.0.0
 
 In the repository there are connectors for:
 
