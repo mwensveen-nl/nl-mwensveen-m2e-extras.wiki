@@ -8,7 +8,7 @@ Configurators like these are needed to prevent the 'Plugin execution not covered
 For more information on project connectors see http://wiki.eclipse.org/M2E_plugin_execution_not_covered
 
 The connectors can be installed in Eclipse by using the update side.
-(http://mwensveen-nl.github.io/nl-mwensveen-m2e-extras/)
+See [here](http://mwensveen-nl.github.io/nl-mwensveen-m2e-extras/)
 
 In the repository there are connectors for:
 
