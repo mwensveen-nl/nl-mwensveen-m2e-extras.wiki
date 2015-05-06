@@ -1,4 +1,4 @@
-This project contains a number of Eclipse M2E project connectors.
+This project contains a number of *Eclipse M2E project connectors*.
 
 
 Configurators like these are needed to prevent the 'Plugin execution not covered by lifecycle configuration' errors you can get from the Eclipse M2E plugin.
@@ -17,10 +17,10 @@ Other versions:
 
 In the repository there are connectors for:
 
-  * org.apache.cxf:cxf-common-xsd:[2.0,3.0):xsdtojava
-  * org.apache.maven.plugins:maven-antrun-plugin:[1.0,2.0):run
-  * org.codehaus.mojo:xml-maven-plugin[1.0,2.0):transform
-  * org.apache.cxf:cxf-codegen-plugin:[2.0,3.0):wsdl2java
-  * com.googlecode.maven-java-formatter-plugin:maven-java-formatter-plugin:[0,1):format
+  * [org.apache.cxf:cxf-common-xsd:[2.0,3.0):xsdtojava](./CXF_XsdToJava.md)
+  * [org.apache.maven.plugins:maven-antrun-plugin:[1.0,2.0):run](./AntRun.md)
+  * [org.codehaus.mojo:xml-maven-plugin[1.0,2.0):transform](./XML_Transform.md)
+  * [org.apache.cxf:cxf-codegen-plugin:[2.0,3.0):wsdl2java](./CXF_Wsdl2Java.md)
+  * [com.googlecode.maven-java-formatter-plugin:maven-java-formatter-plugin:[0,1):format](./maven_java_formatter_plugin.md)
 
-See the Wiki pages for more information about a specific connector.
+Take a look at the [Release Notes](./ReleaseNotes.md)
