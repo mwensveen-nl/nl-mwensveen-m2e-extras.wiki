@@ -1,6 +1,7 @@
 # 5.0.0 #
 * Release for Oxygen with m2e version 1.8
-* restructure maven modules
+* Restructure maven modules
+* Signing of plugins
 
 # 4.0.0 #
 * Release for Neon with m2e version 1.7
