@@ -1,3 +1,6 @@
+# 6.0.0 #
+* Release for Photon with m2e version 1.9
+
 # 5.0.0 #
 * Release for Oxygen with m2e version 1.8
 * Restructure maven modules
