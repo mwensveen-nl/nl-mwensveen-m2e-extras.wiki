@@ -1,3 +1,6 @@
+# 6.1.0 #
+* Release for SimRel 2018-09 with m2e version 1.9.1
+
 # 6.0.0 #
 * Release for Photon with m2e version 1.9
 
